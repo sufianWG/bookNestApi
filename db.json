@@ -1,0 +1,129 @@
+{
+    "books": [
+        {
+            "id": 1,
+            "title": "Fishing with Grandpa",
+            "author": "Rubel Habib",
+            "description": "A colorful children's story about a boy who goes fishing with his grandfather, walks along village paths, and discovers the simple joys and natural beauty of rural life.",
+            "category": "Story",
+            "available_quantity": 8,
+            "image_url": "https://i.ibb.co.com/cK1k4t4t/Nanar-sathe-Mach-Dhora.jpg"
+        },
+        {
+            "id": 2,
+            "title": "Knowledge Through Stories",
+            "author": "Hadith Foundation Bangladesh",
+            "description": "A collection of instructive stories written for young readers and families. Each story ends with a clear lesson intended to encourage moral character and thoughtful living.",
+            "category": "Story",
+            "available_quantity": 5,
+            "image_url": "https://i.ibb.co.com/spdB3vSy/golper-madhyome-ggan.jpg"
+        },
+        {
+            "id": 3,
+            "title": "Listen to Stories, Learn Manners",
+            "author": "Principal Abdur Razzak",
+            "description": "A children's book that uses short, engaging stories to introduce good manners, respectful behavior, and positive moral values in an easy-to-understand way.",
+            "category": "Story",
+            "available_quantity": 11,
+            "image_url": "https://i.ibb.co.com/M5hXJcc2/golpo-shuni-adob-shikhi.jpg"
+        },
+        {
+            "id": 4,
+            "title": "Grandma Stories",
+            "author": "Om Books Editorial Team",
+            "description": "A large-print collection of warm and entertaining tales for children, presented in the familiar style of stories shared by a grandmother and enriched with gentle life lessons.",
+            "category": "Story",
+            "available_quantity": 6,
+            "image_url": "https://i.ibb.co.com/spCwZwdx/Grandma-Stories.jpg"
+        },
+        {
+            "id": 5,
+            "title": "Adobe Photoshop 6 And Web Design with ImageReady 3 and GoLive 5",
+            "author": "Michael Baumgardt",
+            "description": "A visual guide to creating web graphics and page designs with Adobe Photoshop 6, ImageReady 3, and GoLive 5, including practical techniques for preparing and optimizing images for the web.",
+            "category": "Tech",
+            "available_quantity": 4,
+            "image_url": "https://i.ibb.co.com/DPpGmzSC/Adobe-Photoshop-60-Web-Design-Michael-Baumgardt-4ce51-295812.jpg"
+        },
+        {
+            "id": 6,
+            "title": "Complete Adobe Photoshop",
+            "author": "Bappi Ashraf",
+            "description": "A practical Bengali guide to Adobe Photoshop for learners who want to progress from essential editing tools to advanced, professional workflows, projects, effects, and supporting Adobe applications.",
+            "category": "Tech",
+            "available_quantity": 9,
+            "image_url": "https://i.ibb.co.com/sJ2w4cR2/Adobe-photoshop-course.jpg"
+        },
+        {
+            "id": 7,
+            "title": "Git and GitHub",
+            "author": "Jakir Hossain",
+            "description": "A beginner-friendly guide to version control with Git and collaborative development on GitHub, covering the concepts and everyday workflows developers need to manage source code confidently.",
+            "category": "Tech",
+            "available_quantity": 7,
+            "image_url": "https://i.ibb.co.com/d4WTyR9R/Git-and-Git-Hub-Jakir-Hossain-abcaf-286309.jpg"
+        },
+        {
+            "id": 8,
+            "title": "Complete Web Design and Development",
+            "author": "Bappi Ashraf",
+            "description": "A broad, project-oriented introduction to modern website creation, covering HTML5, CSS3, responsive design, Bootstrap, JavaScript, PHP, MySQL, and related tools for building complete web experiences.",
+            "category": "Tech",
+            "available_quantity": 10,
+            "image_url": "https://i.ibb.co.com/VW9ZwN9W/Web-Design-And-Development.png"
+        },
+        {
+            "id": 9,
+            "title": "The Time Machine",
+            "author": "H. G. Wells",
+            "description": "A Victorian scientist travels far into the future and discovers the Eloi and the Morlocks, two very different descendants of humanity, in a pioneering exploration of time travel and social change.",
+            "category": "Science",
+            "available_quantity": 5,
+            "image_url": "https://i.ibb.co.com/JFgC1mhf/The-Time-Machine-H-G-Wells-a98d6-254309.jpg"
+        },
+        {
+            "id": 10,
+            "title": "Teen Science Fiction",
+            "author": "Md. Aminul Hasan Mahin",
+            "description": "A Bengali science-fiction collection for teenage readers, combining imaginative adventures with futuristic ideas, unusual inventions, and questions about how technology may reshape human life.",
+            "category": "Science",
+            "available_quantity": 12,
+            "image_url": "https://i.ibb.co.com/VcCnPv45/Kishore-Science-Fiction-MD-Aminul-Hasan-Mahin-c93ec-363677.jpg"
+        },
+        {
+            "id": 11,
+            "title": "The Starless Sea",
+            "author": "Erin Morgenstern",
+            "description": "Graduate student Zachary Ezra Rawlins discovers a mysterious book containing a story from his own childhood, leading him into a hidden underground world of lost stories, secret societies, love, and magic.",
+            "category": "Science",
+            "available_quantity": 3,
+            "image_url": "https://i.ibb.co.com/V0h8q0GG/The-Starless-Sea-Erin-Morgenstern-7b684-275188.jpg"
+        },
+        {
+            "id": 12,
+            "title": "The Three-Body Problem",
+            "author": "Cixin Liu",
+            "description": "A series of scientists' deaths reveals a conspiracy that reaches across light-years, forcing humanity to confront first contact and an extinction-level threat in a sweeping work of hard science fiction.",
+            "category": "Science",
+            "available_quantity": 8,
+            "image_url": "https://i.ibb.co.com/jkTMygnR/The-Three-Body-Problem-Cixin-Liu-10d0e-271797.jpg"
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "category": "Story",
+            "imageurl": "https://i.ibb.co.com/nsgnsgQr/story.png"
+        },
+        {
+            "id": 2,
+            "category": "Tech",
+            "imageurl": "https://i.ibb.co.com/W452rmQD/tech-cat.png"
+        },
+        {
+            "id": 3,
+            "category": "Science",
+            "imageurl": "https://i.ibb.co.com/YTfHrLMD/science.png"
+        }
+    ]
+}
